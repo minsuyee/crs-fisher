@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the accompanying article."
+title: "crs-fisher: vectorial Fisher-information analysis of coherent Raman scattering microscopy"
+authors:
+  - family-names: Lee
+    given-names: Minsu
+    affiliation: "Independent researcher, Daejeon, Republic of Korea"
+    email: "minsulee@korea.ac.kr"
+version: 1.0.0
+date-released: 2026-12-06
+license: MIT
+repository-code: "https://github.com/minsuyee/crs-fisher"
+preferred-citation:
+  type: article
+  authors:
+    - family-names: Lee
+      given-names: Minsu
+  title: "Where the information goes in coherent Raman microscopy: a vectorial Fisher-information analysis"
+  journal: "Optics Express"   # TODO: update on acceptance
+  year: 2026

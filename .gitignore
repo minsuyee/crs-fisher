@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+_to_delete/
+results/v3c_ring_sweep_prev.json
+results/v3c_ring_sweep_focalnorm.json
